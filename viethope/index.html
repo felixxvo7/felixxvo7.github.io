@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VietHope — Twenty sources into one source of truth · Felix Vo</title>
+<meta name="description" content="Donor records living in spreadsheets, Mailchimp exports, paper and personal inboxes. One CRM across 5,000+ records, and dashboards executives and program teams actually open.">
+<meta name="author" content="Hoang Bao Long (Felix) Vo">
+<meta name="theme-color" content="#0E1F17">
+<link rel="canonical" href="https://felixxvo7.github.io/viethope/">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://felixxvo7.github.io/viethope/">
+<meta property="og:site_name" content="Felix Vo">
+<meta property="og:title" content="VietHope — Twenty sources into one source of truth">
+<meta property="og:description" content="Donor records scattered across spreadsheets, Mailchimp exports, paper and inboxes. One CRM across 5,000+ records.">
+<meta property="og:image" content="https://felixxvo7.github.io/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="VietHope — Twenty sources into one source of truth">
+<meta name="twitter:description" content="Donor records scattered across spreadsheets, exports, paper and inboxes. One CRM across 5,000+ records.">
+<meta name="twitter:image" content="https://felixxvo7.github.io/og.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2032%2032%27%3E%3Crect%20width%3D%2732%27%20height%3D%2732%27%20rx%3D%276%27%20fill%3D%27%230E1F17%27/%3E%3Ccircle%20cx%3D%2716%27%20cy%3D%2716%27%20r%3D%275%27%20fill%3D%27%23C9A86A%27/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<nav id="nav" aria-label="Primary">
+  <div class="wrap nav-inner">
+    <a class="brand" href="../">felix<b>.</b>vo</a>
+    <div class="nav-links">
+      <a href="../#journey">Journey</a>
+      <a class="here" href="../#work">Work</a>
+      <a href="../#stack">Stack</a>
+      <a href="../#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="page-head">
+  <div class="wrap">
+    <a class="backlink" href="../#work"><span class="arr" aria-hidden="true">←</span> All work</a>
+    <span class="ph-when">Jul 2025 – Present</span>
+    <h1>Twenty sources, one source of truth</h1>
+    <div class="ph-org">VietHope Inc. <span>/ Data Analytics Engineer</span></div>
+    <div class="ph-org" style="margin-top:4px">Covina, CA, US</div>
+    <p class="ph-lede">Donor and partner records were spread across Google Sheets, Mailchimp exports, paper, and whichever staff member's inbox they happened to arrive in. Nothing was cleaned before it landed, and nothing was single sourced.</p>
+    <div class="ph-stages">
+      <ul class="stages" aria-label="Lifecycle stages covered">
+        <li class="stage on">Preprocess</li>
+        <li class="stage on">Database</li>
+        <li class="stage on">CRM</li>
+        <li class="stage">Data Science</li>
+        <li class="stage on">BI</li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<section style="padding-top:72px">
+  <div class="wrap">
+
+    <article class="case-block reveal">
+      <div class="case-label">The problem</div>
+      <div class="case-body">
+        <p>More than twenty sources of donor and partner information, none of them organised. In practice that meant:</p>
+        <ul>
+          <li><b>Google Workspace spreadsheets</b>, many of them, with the same person appearing in several</li>
+          <li><b>Mailchimp exports</b>, each a snapshot of a moment that had already passed</li>
+          <li><b>Paper</b></li>
+          <li><b>Individual people's inboxes</b>, which is to say, information that left when they did</li>
+        </ul>
+        <p>The failure was not that any single sheet was wrong. It was that records were scattered across many sheets, <b>inconsistent between them</b>, <b>not cleaned or preprocessed before being entered</b>, <b>not updated</b>, and <b>not single sourced</b>. There was no version of a donor that could be called correct.</p>
+        <p class="pull">For a nonprofit, a duplicate donor is not a data quality statistic. It is the same person being asked for money twice, by an organisation that should know them.</p>
+      </div>
+    </article>
+
+    <article class="case-block reveal">
+      <div class="case-label">What I built</div>
+      <div class="case-body">
+        <h3>A CRM with one definition of a record</h3>
+        <p>Twenty plus sources aggregated into a single source of truth covering <b>5,000+ donor and partner records</b>. The consolidation was the visible part. The part that keeps it working is that cleaning and standardisation now happen <b>on the way in</b>, rather than being a periodic cleanup somebody eventually gets around to.</p>
+        <h3>Azure SQL and ETL underneath it</h3>
+        <p>Pipelines that deduplicate and standardise records before they land, so the source stays clean rather than being repaired after the fact. This is what makes real time grant and donor tracking possible at all.</p>
+        <h3>Looker on top of it</h3>
+        <p>Dashboards with dynamic filters giving visibility into the pipeline, which removed the manual reporting cycle entirely.</p>
+      </div>
+    </article>
+
+    <article class="case-block reveal">
+      <div class="case-label">Constraints worth naming</div>
+      <div class="case-body">
+        <p><b>Azure SQL and Looker were chosen on budget and donated licensing</b>, not on a free technical evaluation. That is the normal condition of nonprofit data work and I would rather state it than imply I had a blank sheet.</p>
+        <p>It shapes the design more than it sounds like it would. When the platform is fixed by what has been donated, the engineering effort moves into making the ingest disciplined enough that the platform choice stops mattering.</p>
+      </div>
+    </article>
+
+    <article class="case-block reveal">
+      <div class="case-label">The result</div>
+      <div class="case-body">
+        <table class="dt">
+          <caption>Consolidation</caption>
+          <thead><tr><th scope="col">Measure</th><th scope="col">Value</th></tr></thead>
+          <tbody>
+            <tr><td>Sources aggregated into one CRM</td><td class="v">20+</td></tr>
+            <tr><td>Donor and partner records unified</td><td class="v">5,000+</td></tr>
+            <tr><td>Manual reporting cycle</td><td class="v">Removed</td></tr>
+          </tbody>
+        </table>
+        <p style="margin-top:28px">The dashboards are used by <b>executives</b>, <b>program teams</b> and <b>marketing teams</b> — three audiences who previously would each have asked someone to assemble a different spreadsheet.</p>
+      </div>
+    </article>
+
+    <article class="case-block reveal">
+      <div class="case-label">Where it goes next</div>
+      <div class="case-body">
+        <p>Still in progress. The current direction is improving the dashboards and sharpening the business impact behind them, and using the data to support other teams rather than only the fundraising side.</p>
+        <p>The interesting shift is that the work has moved past consolidation. Once there is one source of truth, the question stops being <em>where is the data</em> and starts being <em>what should we do about what it says</em>.</p>
+      </div>
+    </article>
+
+    <nav class="pager" style="margin-top:56px" aria-label="Other roles">
+      <a href="../sanofi/"><span class="pg-k">Previous</span><span class="pg-v">Business Data Science &amp; A2R Trainee, Sanofi</span></a>
+      <a class="next" href="../amazing-people/"><span class="pg-k">Next</span><span class="pg-v">Co-Founder, Head of Product &amp; AI, Atlas Go</span></a>
+    </nav>
+
+  </div>
+</section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow">Let us build something</span>
+      <h2 style="margin-top:18px">Always up for a good data problem.</h2>
+      <p class="sub">Reach out about 2026 internships in business analysis, insight, or AI product. Or anything that needs cleaner data and a sharper decision at the end of it.</p>
+      <div class="contact-row">
+        <a class="btn btn-solid" href="mailto:felixv.work@outlook.com">felixv.work@outlook.com</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/felixvo7/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+    <div class="foot-meta">
+      <span>Hoang Bao Long (Felix) Vo</span>
+      <a href="tel:+14315572611">(431) 557 2611</a>
+      <span>Winnipeg, MB</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../site.js"></script>
+</body>
+</html>

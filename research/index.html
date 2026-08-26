@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Research — Learning how people move between health regions · Felix Vo</title>
+<meta name="description" content="A gravity and graph neural network hybrid that learns mobility across 111 Canadian health regions, testing whether better movement maps make metapopulation epidemic models sharper.">
+<meta name="author" content="Hoang Bao Long (Felix) Vo">
+<meta name="theme-color" content="#0E1F17">
+<link rel="canonical" href="https://felixxvo7.github.io/research/">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://felixxvo7.github.io/research/">
+<meta property="og:site_name" content="Felix Vo">
+<meta property="og:title" content="Research — Learning how people move between health regions">
+<meta property="og:description" content="A gravity and GNN hybrid across 111 Canadian health regions, testing whether better movement maps sharpen epidemic models.">
+<meta property="og:image" content="https://felixxvo7.github.io/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Research — Learning how people move between health regions">
+<meta name="twitter:description" content="A gravity and GNN hybrid across 111 Canadian health regions, testing whether better movement maps sharpen epidemic models.">
+<meta name="twitter:image" content="https://felixxvo7.github.io/og.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2032%2032%27%3E%3Crect%20width%3D%2732%27%20height%3D%2732%27%20rx%3D%276%27%20fill%3D%27%230E1F17%27/%3E%3Ccircle%20cx%3D%2716%27%20cy%3D%2716%27%20r%3D%275%27%20fill%3D%27%23C9A86A%27/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<nav id="nav" aria-label="Primary">
+  <div class="wrap nav-inner">
+    <a class="brand" href="../">felix<b>.</b>vo</a>
+    <div class="nav-links">
+      <a href="../#journey">Journey</a>
+      <a class="here" href="../#work">Work</a>
+      <a href="../#stack">Stack</a>
+      <a href="../#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="page-head">
+  <div class="wrap">
+    <a class="backlink" href="../#work"><span class="arr" aria-hidden="true">←</span> All work</a>
+    <span class="ph-when">Nov 2025 – Present</span>
+    <h1>Learning how people actually move</h1>
+    <div class="ph-org">University of Manitoba <span>/ Research Assistant</span></div>
+    <div class="ph-org" style="margin-top:4px">Winnipeg, Canada</div>
+    <p class="ph-lede">Whether a graph neural network that learns mobility from data, rather than assuming a distance decay formula, produces synthetic flows that make metapopulation epidemic models more accurate against health region COVID-19 wave one data.</p>
+    <div class="ph-stages">
+      <ul class="stages" aria-label="Lifecycle stages covered">
+        <li class="stage on">Preprocess</li>
+        <li class="stage">Database</li>
+        <li class="stage">CRM</li>
+        <li class="stage on">Data Science</li>
+        <li class="stage">BI</li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<section style="padding-top:72px">
+  <div class="wrap">
+
+    <article class="case-block reveal">
+      <div class="case-label">Why not gravity</div>
+      <div class="case-body">
+        <p>The gravity model assumes flow between two regions is a <b>fixed formula of population mass and distance or cost</b>. It is a reasonable first approximation and it has carried epidemiological modelling a long way. It also assumes away most of what makes movement interesting.</p>
+        <p>Three things it structurally cannot represent:</p>
+        <ul>
+          <li><b>Asymmetric flows.</b> People commuting into a city centre and back out are not a symmetric exchange, and gravity treats the pair as one number.</li>
+          <li><b>Network effects from indirect connections.</b> Hub regions and multi hop spread do not exist in a formula that only ever looks at two regions at a time.</li>
+          <li><b>Covariates interacting non linearly</b> — income, transport mode. Gravity has no place to put them.</li>
+        </ul>
+        <p class="pull">A GNN learns flow patterns directly from the region adjacency graph instead of assuming a fixed functional form, so it can in principle capture the movement structure a distance decay formula assumes away.</p>
+        <p>The honest framing is the one in that sentence: <em>in principle</em>. Establishing that it does so in practice, against a gravity baseline, is what the work is for.</p>
+      </div>
+    </article>
+
+    <article class="case-block reveal">
+      <div class="case-label">The approach</div>
+      <div class="case-body">
+        <p>A <b>gravity and Graph Neural Network hybrid</b> mobility generator covering <b>111 Canadian health regions</b>, using <b>GATv2</b> with <b>GRU</b> temporal encoding and mode specific flow calibration.</p>
+        <p>The hybrid framing matters. The gravity component is not discarded — it supplies a physically sensible prior, and the network learns the structured deviation from it rather than learning flows from nothing.</p>
+        <p>GNN refined synthetic flows are then validated against the gravity baseline for metapopulation epidemic accuracy, using <b>PHAC COVID-19 wave one data</b> to study spatial and temporal outbreak dynamics.</p>
+      </div>
+    </article>
+
+    <article class="case-block reveal">
+      <div class="case-label">Status</div>
+      <div class="case-body">
+        <p><b>In progress. Not submitted, not published.</b> Currently at a supervisor presentation checkpoint, after several research pivots.</p>
+        <p>This is purely academic work and independent of my business roles. I keep it here because it is the part of the data lifecycle where I get to be wrong slowly and carefully, which is a different discipline from being right by Friday.</p>
+      </div>
+    </article>
+
+    <nav class="pager" style="margin-top:56px" aria-label="Other roles">
+      <a href="../amazing-people/"><span class="pg-k">Previous</span><span class="pg-v">Co-Founder, Head of Product &amp; AI, Atlas Go</span></a>
+      <a class="next" href="../sanofi/"><span class="pg-k">Next</span><span class="pg-v">Business Data Science &amp; A2R Trainee, Sanofi</span></a>
+    </nav>
+
+  </div>
+</section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow">Let us build something</span>
+      <h2 style="margin-top:18px">Always up for a good data problem.</h2>
+      <p class="sub">Reach out about 2026 internships in business analysis, insight, or AI product. Or anything that needs cleaner data and a sharper decision at the end of it.</p>
+      <div class="contact-row">
+        <a class="btn btn-solid" href="mailto:felixv.work@outlook.com">felixv.work@outlook.com</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/felixvo7/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+    <div class="foot-meta">
+      <span>Hoang Bao Long (Felix) Vo</span>
+      <a href="tel:+14315572611">(431) 557 2611</a>
+      <span>Winnipeg, MB</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../site.js"></script>
+</body>
+</html>

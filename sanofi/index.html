@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sanofi Aventis — Forecasting a diabetes portfolio · Felix Vo</title>
+<meta name="description" content="Sell out forecasting at 5 to 10% MAPE for a diabetes portfolio that had been running on judgment, and a two day manual reporting build cut to thirty seconds.">
+<meta name="author" content="Hoang Bao Long (Felix) Vo">
+<meta name="theme-color" content="#0E1F17">
+<link rel="canonical" href="https://felixxvo7.github.io/sanofi/">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://felixxvo7.github.io/sanofi/">
+<meta property="og:site_name" content="Felix Vo">
+<meta property="og:title" content="Sanofi Aventis — Forecasting a diabetes portfolio">
+<meta property="og:description" content="Sell out forecasting at 5 to 10% MAPE for a portfolio running on judgment, and a two day manual reporting build cut to thirty seconds.">
+<meta property="og:image" content="https://felixxvo7.github.io/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sanofi Aventis — Forecasting a diabetes portfolio">
+<meta name="twitter:description" content="Sell out forecasting at 5 to 10% MAPE, and a two day manual reporting build cut to thirty seconds.">
+<meta name="twitter:image" content="https://felixxvo7.github.io/og.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2032%2032%27%3E%3Crect%20width%3D%2732%27%20height%3D%2732%27%20rx%3D%276%27%20fill%3D%27%230E1F17%27/%3E%3Ccircle%20cx%3D%2716%27%20cy%3D%2716%27%20r%3D%275%27%20fill%3D%27%23C9A86A%27/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<nav id="nav" aria-label="Primary">
+  <div class="wrap nav-inner">
+    <a class="brand" href="../">felix<b>.</b>vo</a>
+    <div class="nav-links">
+      <a href="../#journey">Journey</a>
+      <a class="here" href="../#work">Work</a>
+      <a href="../#stack">Stack</a>
+      <a href="../#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="page-head">
+  <div class="wrap">
+    <a class="backlink" href="../#work"><span class="arr" aria-hidden="true">←</span> All work</a>
+    <span class="ph-when">May 2025 – Oct 2025</span>
+    <h1>Forecasting a portfolio that had been running on judgment</h1>
+    <div class="ph-org">Sanofi Aventis <span>/ Business Data Science &amp; A2R Trainee</span></div>
+    <div class="ph-org" style="margin-top:4px">Southeast Asia and India <span>/ Remote</span></div>
+    <p class="ph-lede">Five diabetes SKUs were being forecast on experience and a set of built in BI dashboards. Supply chain, commercial and finance were all making decisions off it, and all three were guessing.</p>
+    <div class="ph-stages">
+      <ul class="stages" aria-label="Lifecycle stages covered">
+        <li class="stage on">Preprocess</li>
+        <li class="stage on">Database</li>
+        <li class="stage">CRM</li>
+        <li class="stage on">Data Science</li>
+        <li class="stage on">BI</li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<section style="padding-top:72px">
+  <div class="wrap">
+
+    <article class="case-block reveal">
+      <div class="case-label">The problem</div>
+      <div class="case-body">
+        <p>There was no forecasting model. Sell out for the diabetes portfolio was projected from <b>someone's judgment</b>, supported by whatever the built in BI dashboards happened to show. Reporting was assembled <b>by hand in Excel</b>, and a single cycle took one to two days.</p>
+        <p>That is a defensible way to run a small, stable market. It stops being defensible when three separate functions depend on the output and none of them can see how it was reached.</p>
+        <h3>Who was actually paying for it</h3>
+        <ul>
+          <li><b>Supply chain</b> had no accurate forecast to supply against, which flowed straight through to importing and distributing product to hospitals and pharmacies. Getting this wrong is not a reporting inconvenience. It is stock sitting in the wrong country, or not arriving.</li>
+          <li><b>Commercial</b> had no read on the trend, so marketing spend was planned without knowing which direction the portfolio was moving.</li>
+          <li><b>Finance</b> could not arrange the budget with any confidence, because the number it depended on was an opinion.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="case-block reveal">
+      <div class="case-label">What I built</div>
+      <div class="case-body">
+        <p>Two things, aimed at the two different failures.</p>
+        <h3>A sell out forecasting model</h3>
+        <p>A combination of <b>statistical time series and ML/DL methods</b>, built as an improvement on work the team had already started rather than a greenfield replacement. That mattered politically as much as technically: it inherited the team's existing assumptions instead of arriving to overturn them.</p>
+        <p>It forecasts <b>monthly and quarterly</b>, broken down <b>by SKU, by channel and by region</b>, which is the grain the downstream teams actually plan at. A single national annual number would have been easier to build and useless to act on.</p>
+        <h3>A reporting pipeline that runs itself</h3>
+        <p>Cost allocation, P&amp;L reporting and the SAP pipelines were automated with a <b>Python and VBA hybrid</b>. VBA is not the fashionable half of that sentence, but it is what the finance team already had and already trusted, and it meant the automation landed inside their existing workflow instead of beside it.</p>
+      </div>
+    </article>
+
+    <article class="case-block reveal">
+      <div class="case-label">The result</div>
+      <div class="case-body">
+        <div class="ba">
+          <div class="ba-cell">
+            <div class="ba-k">Before</div>
+            <div class="ba-v">1–2 days</div>
+            <div class="ba-n">manual Excel reporting build, every cycle</div>
+          </div>
+          <div class="ba-arrow" aria-hidden="true">→</div>
+          <div class="ba-cell after">
+            <div class="ba-k">After</div>
+            <div class="ba-v">30 seconds</div>
+            <div class="ba-n">Python and VBA hybrid, same output</div>
+          </div>
+        </div>
+        <table class="dt" style="margin-top:32px">
+          <caption>Forecast accuracy, 5 diabetes SKUs</caption>
+          <thead><tr><th scope="col">Measure</th><th scope="col">Value</th></tr></thead>
+          <tbody>
+            <tr><td>Forecast error, MAPE</td><td class="v">5–10%</td></tr>
+            <tr><td>Variance to budget</td><td class="v">0.1%</td></tr>
+            <tr><td>Legal entities consolidated in Power BI</td><td class="v">6+</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <article class="case-block reveal">
+      <div class="case-label">What changed</div>
+      <div class="case-body">
+        <p>The forecast gave the <b>Multi Country Organization</b> a defensible basis to align budget and selling plans across the diabetes portfolio. <b>Supply chain</b> and <b>commercial</b> were the two functions that felt it most directly, with the marketing plan becoming meaningfully more efficient once it was built on a trend rather than an instinct.</p>
+        <p>The automation had a second effect I did not anticipate when I started it. Once local reporting was fast and consistent, it became a <b>vehicle for knowledge moving from the local markets up into the regional hubs</b>. The bottleneck had never really been analysis. It was that nobody could afford two days to produce something shareable.</p>
+        <p class="pull">The automation was pitched as a time saving. What it actually bought was the ability for a small market to be heard by the hubs at all.</p>
+      </div>
+    </article>
+
+    <article class="case-block reveal">
+      <div class="case-label">Hardest part</div>
+      <div class="case-body">
+        <p>Not the modelling. The hardest part was <b>understanding what the insight actually was, and then explaining and interpreting the trend</b> to people who would act on it.</p>
+        <p>A model that produces 5 to 10% MAPE and cannot be explained to a commercial lead is not finished. Most of the difficulty in this role sat in that last translation step, between a number being correct and a number being usable by someone who has to commit budget against it.</p>
+      </div>
+    </article>
+
+    <p class="case-label" style="color:var(--sage);margin-top:44px;font-size:11.5px;letter-spacing:.1em">Note — market names, volumes and trend directions are withheld. Figures shown are accuracy and process metrics only.</p>
+
+    <nav class="pager" style="margin-top:56px" aria-label="Other roles">
+      <a href="../research/"><span class="pg-k">Previous</span><span class="pg-v">Research Assistant, University of Manitoba</span></a>
+      <a class="next" href="../viethope/"><span class="pg-k">Next</span><span class="pg-v">Data Analytics Engineer, VietHope</span></a>
+    </nav>
+
+  </div>
+</section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow">Let us build something</span>
+      <h2 style="margin-top:18px">Always up for a good data problem.</h2>
+      <p class="sub">Reach out about 2026 internships in business analysis, insight, or AI product. Or anything that needs cleaner data and a sharper decision at the end of it.</p>
+      <div class="contact-row">
+        <a class="btn btn-solid" href="mailto:felixv.work@outlook.com">felixv.work@outlook.com</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/felixvo7/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+    <div class="foot-meta">
+      <span>Hoang Bao Long (Felix) Vo</span>
+      <a href="tel:+14315572611">(431) 557 2611</a>
+      <span>Winnipeg, MB</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../site.js"></script>
+</body>
+</html>

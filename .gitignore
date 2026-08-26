@@ -1,0 +1,10 @@
+# Raw interview notes — INTERNAL ONLY.
+# Contains named markets, retracted metrics, and the reasoning behind what was
+# deliberately withheld from the public pages. Stays on disk, never in git.
+docs/superpowers/specs/interview-notes.md
+
+# Design-linter cache (regenerated on demand)
+.impeccable/hook.cache.json
+
+# Local design-linter state, not part of the site
+.impeccable/
