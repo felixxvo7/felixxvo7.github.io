@@ -418,3 +418,15 @@ footer .sub{max-width:44ch;margin:0 auto 38px;color:var(--beige)}
 .pg-k{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--sage);display:block}
 .pg-v{font-family:"Fraunces",serif;font-size:19px;color:var(--cream);display:block;margin-top:10px;line-height:1.2}
 .pager .next{text-align:right}
+
+/* charts */
+.chart{margin:30px 0 8px}
+.chart svg{display:block;width:100%;height:auto}
+.chart figcaption{font-family:"JetBrains Mono",monospace;font-size:11.5px;color:var(--sage);letter-spacing:.04em;margin-top:12px;line-height:1.6}
+.chart figcaption b{color:var(--gold);font-weight:500}
+.chart-scroll{overflow-x:auto}
+.chart-scroll svg{min-width:640px}
+.rc-viz{margin:4px 0 2px;opacity:.9}
+.rc-viz svg{display:block;width:100%;max-width:300px;height:auto}
+.rc-prev{font-family:"JetBrains Mono",monospace;font-size:11.5px;color:var(--sage);margin-top:-2px}
+.rc-prev b{color:var(--gold);font-weight:500}

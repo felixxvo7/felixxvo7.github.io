@@ -3,22 +3,22 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>VietHope — Twenty sources into one source of truth · Felix Vo</title>
-<meta name="description" content="Donor records living in spreadsheets, Mailchimp exports, paper and personal inboxes. One CRM across 5,000+ records, and dashboards executives and program teams actually open.">
+<title>VietHope · Ten systems into one source of truth · Felix Vo</title>
+<meta name="description" content="Donor records living in spreadsheets, Mailchimp exports, paper and personal inboxes. One source of truth across 10,000+ records, and a promotion to lead the data team.">
 <meta name="author" content="Hoang Bao Long (Felix) Vo">
 <meta name="theme-color" content="#0E1F17">
 <link rel="canonical" href="https://felixxvo7.github.io/viethope/">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://felixxvo7.github.io/viethope/">
 <meta property="og:site_name" content="Felix Vo">
-<meta property="og:title" content="VietHope — Twenty sources into one source of truth">
-<meta property="og:description" content="Donor records scattered across spreadsheets, Mailchimp exports, paper and inboxes. One CRM across 5,000+ records.">
+<meta property="og:title" content="VietHope · Ten systems into one source of truth">
+<meta property="og:description" content="Donor records scattered across spreadsheets, Mailchimp exports, paper and inboxes. One source of truth across 10,000+ records.">
 <meta property="og:image" content="https://felixxvo7.github.io/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="VietHope — Twenty sources into one source of truth">
-<meta name="twitter:description" content="Donor records scattered across spreadsheets, exports, paper and inboxes. One CRM across 5,000+ records.">
+<meta name="twitter:title" content="VietHope · Ten systems into one source of truth">
+<meta name="twitter:description" content="Donor records scattered across spreadsheets, exports, paper and inboxes. One source of truth across 10,000+ records.">
 <meta name="twitter:image" content="https://felixxvo7.github.io/og.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2032%2032%27%3E%3Crect%20width%3D%2732%27%20height%3D%2732%27%20rx%3D%276%27%20fill%3D%27%230E1F17%27/%3E%3Ccircle%20cx%3D%2716%27%20cy%3D%2716%27%20r%3D%275%27%20fill%3D%27%23C9A86A%27/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -46,10 +46,10 @@
 <header class="page-head">
   <div class="wrap">
     <a class="backlink" href="../#work"><span class="arr" aria-hidden="true">←</span> All work</a>
-    <span class="ph-when">Jul 2025 – Present</span>
-    <h1>Twenty sources, one source of truth</h1>
-    <div class="ph-org">VietHope Inc. <span>/ Data Analytics Engineer</span></div>
-    <div class="ph-org" style="margin-top:4px">Covina, CA, US</div>
+    <span class="ph-when">Jul 2025 to Present</span>
+    <h1>Ten systems, one source of truth, then the team</h1>
+    <div class="ph-org">VietHope Inc. <span>/ Data Systems and Analytics Manager</span></div>
+    <div class="ph-org" style="margin-top:4px">Covina, CA, US <span>/ promoted from Data Analytics Engineer, Nov 2026</span></div>
     <p class="ph-lede">Donor and partner records were spread across Google Sheets, Mailchimp exports, paper, and whichever staff member's inbox they happened to arrive in. Nothing was cleaned before it landed, and nothing was single sourced.</p>
     <div class="ph-stages">
       <ul class="stages" aria-label="Lifecycle stages covered">
@@ -70,7 +70,7 @@
     <article class="case-block reveal">
       <div class="case-label">The problem</div>
       <div class="case-body">
-        <p>More than twenty sources of donor and partner information, none of them organised. In practice that meant:</p>
+        <p>More than ten systems held donor, partner and program information, none of them organised. In practice that meant:</p>
         <ul>
           <li><b>Google Workspace spreadsheets</b>, many of them, with the same person appearing in several</li>
           <li><b>Mailchimp exports</b>, each a snapshot of a moment that had already passed</li>
@@ -85,19 +85,33 @@
     <article class="case-block reveal">
       <div class="case-label">What I built</div>
       <div class="case-body">
-        <h3>A CRM with one definition of a record</h3>
-        <p>Twenty plus sources aggregated into a single source of truth covering <b>5,000+ donor and partner records</b>. The consolidation was the visible part. The part that keeps it working is that cleaning and standardisation now happen <b>on the way in</b>, rather than being a periodic cleanup somebody eventually gets around to.</p>
-        <h3>Azure SQL and ETL underneath it</h3>
-        <p>Pipelines that deduplicate and standardise records before they land, so the source stays clean rather than being repaired after the fact. This is what makes real time grant and donor tracking possible at all.</p>
-        <h3>Looker on top of it</h3>
-        <p>Dashboards with dynamic filters giving visibility into the pipeline, which removed the manual reporting cycle entirely.</p>
+        <h3>One definition of a record</h3>
+        <p>An <b>Azure PostgreSQL</b> database with <b>Azure Data Factory</b> pipelines, consolidating 10+ sources and resolving duplicates across <b>10,000+ records</b>. Cleaning and standardisation happen <b>on the way in</b>, rather than being a periodic cleanup somebody eventually gets around to.</p>
+        <h3>An in-house CRM that stays in sync</h3>
+        <p>I led the design and deployment of an in-house CRM with <b>idempotent contact sync</b>, so the same person arriving from three places becomes one record, not three. It is now the source of truth behind <b>READY's $1M program</b>.</p>
+        <h3>Pipelines out, not just in</h3>
+        <p>Sync pipelines connect the core database to <b>Salesforce, Stripe, Brevo, Mailchimp and Looker</b>, automating the marketing and reporting flows behind <b>20+ campaigns</b>. Looker dashboards replaced multi-sheet Excel reporting and about <b>10 hours of manual work every week</b>.</p>
+        <figure class="chart chart-scroll"><!--chart:vh-flow--><svg role="img" aria-labelledby="vh-flow-t" viewBox="0 0 820 280" xmlns="http://www.w3.org/2000/svg"><text x="20" y="22" font-family="'JetBrains Mono', monospace" font-size="11" fill="#7FA88C" text-anchor="start" font-weight="400">BEFORE: 10+ SYSTEMS</text><rect x="20" y="50" width="170" height="34" rx="6" fill="#16352A" stroke="#2F5A45" stroke-dasharray="4 4"/><text x="34" y="72" font-family="'Instrument Sans', system-ui, sans-serif" font-size="13" fill="#E8E0CF" text-anchor="start" font-weight="400">Google Sheets</text><path d="M190,67 C245.0,67 245.0,150 300,150" fill="none" stroke="#7FA88C" stroke-width="1"/><circle cx="300" cy="150" r="2.6" fill="#7FA88C"/><rect x="20" y="102" width="170" height="34" rx="6" fill="#16352A" stroke="#2F5A45" stroke-dasharray="4 4"/><text x="34" y="124" font-family="'Instrument Sans', system-ui, sans-serif" font-size="13" fill="#E8E0CF" text-anchor="start" font-weight="400">Mailchimp exports</text><path d="M190,119 C245.0,119 245.0,150 300,150" fill="none" stroke="#7FA88C" stroke-width="1"/><circle cx="300" cy="150" r="2.6" fill="#7FA88C"/><rect x="20" y="154" width="170" height="34" rx="6" fill="#16352A" stroke="#2F5A45" stroke-dasharray="4 4"/><text x="34" y="176" font-family="'Instrument Sans', system-ui, sans-serif" font-size="13" fill="#E8E0CF" text-anchor="start" font-weight="400">Paper forms</text><path d="M190,171 C245.0,171 245.0,150 300,150" fill="none" stroke="#7FA88C" stroke-width="1"/><circle cx="300" cy="150" r="2.6" fill="#7FA88C"/><rect x="20" y="206" width="170" height="34" rx="6" fill="#16352A" stroke="#2F5A45" stroke-dasharray="4 4"/><text x="34" y="228" font-family="'Instrument Sans', system-ui, sans-serif" font-size="13" fill="#E8E0CF" text-anchor="start" font-weight="400">Staff inboxes</text><path d="M190,223 C245.0,223 245.0,150 300,150" fill="none" stroke="#7FA88C" stroke-width="1"/><circle cx="300" cy="150" r="2.6" fill="#7FA88C"/><rect x="300" y="100" width="190" height="100" rx="6" fill="#2F5A45" stroke="#C9A86A"/><text x="395" y="136" font-family="'Fraunces', serif" font-size="15" fill="#F4EFE3" text-anchor="middle" font-weight="600">One source of truth</text><text x="395" y="158" font-family="'JetBrains Mono', monospace" font-size="12" fill="#E8E0CF" text-anchor="middle" font-weight="400">Azure PostgreSQL</text><text x="395" y="176" font-family="'JetBrains Mono', monospace" font-size="12" fill="#E8E0CF" text-anchor="middle" font-weight="400">Data Factory ETL, dedupe</text><text x="395" y="220" font-family="'JetBrains Mono', monospace" font-size="13" fill="#C9A86A" text-anchor="middle" font-weight="400">10,000+ records</text><text x="600" y="22" font-family="'JetBrains Mono', monospace" font-size="11" fill="#7FA88C" text-anchor="start" font-weight="400">AFTER: SYNCED OUT</text><path d="M490,150 C545.0,150 545.0,69 600,69" fill="none" stroke="#C9A86A" stroke-width="1.2"/><circle cx="600" cy="69" r="2.6" fill="#C9A86A"/><rect x="600" y="52" width="200" height="34" rx="6" fill="#16352A" stroke="#2F5A45"/><text x="614" y="74" font-family="'Instrument Sans', system-ui, sans-serif" font-size="13" fill="#E8E0CF" text-anchor="start" font-weight="400">Salesforce Nonprofit Cloud</text><path d="M490,150 C545.0,150 545.0,121 600,121" fill="none" stroke="#C9A86A" stroke-width="1.2"/><circle cx="600" cy="121" r="2.6" fill="#C9A86A"/><rect x="600" y="104" width="200" height="34" rx="6" fill="#16352A" stroke="#2F5A45"/><text x="614" y="126" font-family="'Instrument Sans', system-ui, sans-serif" font-size="13" fill="#E8E0CF" text-anchor="start" font-weight="400">Looker dashboards</text><path d="M490,150 C545.0,150 545.0,173 600,173" fill="none" stroke="#C9A86A" stroke-width="1.2"/><circle cx="600" cy="173" r="2.6" fill="#C9A86A"/><rect x="600" y="156" width="200" height="34" rx="6" fill="#16352A" stroke="#2F5A45"/><text x="614" y="178" font-family="'Instrument Sans', system-ui, sans-serif" font-size="13" fill="#E8E0CF" text-anchor="start" font-weight="400">Stripe, Brevo, Mailchimp</text><path d="M490,150 C545.0,150 545.0,225 600,225" fill="none" stroke="#C9A86A" stroke-width="1.2"/><circle cx="600" cy="225" r="2.6" fill="#C9A86A"/><rect x="600" y="208" width="200" height="34" rx="6" fill="#16352A" stroke="#2F5A45"/><text x="614" y="230" font-family="'Instrument Sans', system-ui, sans-serif" font-size="13" fill="#E8E0CF" text-anchor="start" font-weight="400">Google Ads and GA</text><title id="vh-flow-t">Ten plus scattered systems consolidated into one Azure PostgreSQL source of truth of 10,000+ records, synced to Salesforce, Looker, Stripe, Brevo, Mailchimp and Google Ads.</title></svg><!--/chart:vh-flow--><figcaption>Before and after. Sources on the left, the systems now fed from one place on the right.</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="case-block reveal">
+      <div class="case-label">Then I got promoted</div>
+      <div class="case-body">
+        <p>In November 2026 the role changed from building the data layer to running it. As <b>Data Systems and Analytics Manager</b> I lead a <b>5-person data team</b>, and I am project lead for VietHope's <b>Digital Growth Initiative</b>: a <b>10-person team across the US and Vietnam</b>, spanning marketing, tech and data, scaling online fundraising through Google Ads and Salesforce for a program valued at <b>$150K+ a year</b>.</p>
+        <ul>
+          <li>Architecting the move of the donor CRM to <b>Salesforce Nonprofit Cloud</b></li>
+          <li><b>Google Analytics conversion tracking</b> that follows a donor from ad click to donation</li>
+          <li>Coordinating executives, the technical manager, an outside consultant and the dev team around one plan</li>
+        </ul>
+        <figure class="chart chart-scroll"><!--chart:vh-time--><svg role="img" aria-labelledby="vh-time-t" viewBox="0 0 820 250" xmlns="http://www.w3.org/2000/svg"><line x1="40" y1="70" x2="780" y2="70" stroke="#27463A" stroke-width="2"/><line x1="40" y1="70" x2="600" y2="70" stroke="#2F5A45" stroke-width="6" stroke-linecap="round"/><circle cx="40" cy="70" r="7" fill="#0E1F17" stroke="#2F5A45" stroke-width="2"/><text x="40" y="46" font-family="'JetBrains Mono', monospace" font-size="11" fill="#7FA88C" text-anchor="start" font-weight="400">JUL 2025 TO NOV 2026</text><text x="40" y="30" font-family="'Fraunces', serif" font-size="15" fill="#F4EFE3" text-anchor="start" font-weight="600">Data Analytics Engineer</text><line x1="600" y1="70" x2="780" y2="70" stroke="#C9A86A" stroke-width="6" stroke-linecap="round"/><circle cx="600" cy="70" r="7" fill="#0E1F17" stroke="#C9A86A" stroke-width="2"/><text x="780" y="46" font-family="'JetBrains Mono', monospace" font-size="11" fill="#7FA88C" text-anchor="end" font-weight="400">NOV 2026 TO NOW</text><text x="780" y="30" font-family="'Fraunces', serif" font-size="15" fill="#F4EFE3" text-anchor="end" font-weight="600">Data Systems and Analytics Manager</text><text x="600" y="100" font-family="'JetBrains Mono', monospace" font-size="11" fill="#C9A86A" text-anchor="start" font-weight="400">PROMOTED</text><text x="40" y="128" font-family="'JetBrains Mono', monospace" font-size="11" fill="#7FA88C" text-anchor="start" font-weight="400">OWNED</text><circle cx="44" cy="150" r="2.5" fill="#2F5A45"/><text x="56" y="154" font-family="'Instrument Sans', system-ui, sans-serif" font-size="13" fill="#E8E0CF" text-anchor="start" font-weight="400">Designed the in-house CRM, idempotent contact sync</text><circle cx="44" cy="174" r="2.5" fill="#2F5A45"/><text x="56" y="178" font-family="'Instrument Sans', system-ui, sans-serif" font-size="13" fill="#E8E0CF" text-anchor="start" font-weight="400">Data warehouse and ETL across 10+ systems</text><circle cx="44" cy="198" r="2.5" fill="#2F5A45"/><text x="56" y="202" font-family="'Instrument Sans', system-ui, sans-serif" font-size="13" fill="#E8E0CF" text-anchor="start" font-weight="400">Looker dashboards for program leadership</text><circle cx="44" cy="222" r="2.5" fill="#2F5A45"/><text x="56" y="226" font-family="'Instrument Sans', system-ui, sans-serif" font-size="13" fill="#E8E0CF" text-anchor="start" font-weight="400">CRM behind READY's $1M program</text><text x="430" y="128" font-family="'JetBrains Mono', monospace" font-size="11" fill="#7FA88C" text-anchor="start" font-weight="400">NOW LEADING</text><circle cx="434" cy="150" r="2.5" fill="#C9A86A"/><text x="446" y="154" font-family="'Instrument Sans', system-ui, sans-serif" font-size="13" fill="#E8E0CF" text-anchor="start" font-weight="400">Lead a 5-person data team</text><circle cx="434" cy="174" r="2.5" fill="#C9A86A"/><text x="446" y="178" font-family="'Instrument Sans', system-ui, sans-serif" font-size="13" fill="#E8E0CF" text-anchor="start" font-weight="400">Project lead, 10-person US and VN team</text><circle cx="434" cy="198" r="2.5" fill="#C9A86A"/><text x="446" y="202" font-family="'Instrument Sans', system-ui, sans-serif" font-size="13" fill="#E8E0CF" text-anchor="start" font-weight="400">Salesforce Nonprofit Cloud migration</text><circle cx="434" cy="222" r="2.5" fill="#C9A86A"/><text x="446" y="226" font-family="'Instrument Sans', system-ui, sans-serif" font-size="13" fill="#E8E0CF" text-anchor="start" font-weight="400">Google Ads fundraising, $150K+ / yr</text><title id="vh-time-t">Promotion from Data Analytics Engineer (July 2025 to November 2026) to Data Systems and Analytics Manager (November 2026 to now).</title></svg><!--/chart:vh-time--><figcaption>Seventeen months as an engineer, then the team.</figcaption></figure>
       </div>
     </article>
 
     <article class="case-block reveal">
       <div class="case-label">Constraints worth naming</div>
       <div class="case-body">
-        <p><b>Azure SQL and Looker were chosen on budget and donated licensing</b>, not on a free technical evaluation. That is the normal condition of nonprofit data work and I would rather state it than imply I had a blank sheet.</p>
+        <p><b>Much of the stack was chosen on budget and donated licensing</b>, not on a free technical evaluation. That is the normal condition of nonprofit data work and I would rather state it than imply I had a blank sheet.</p>
         <p>It shapes the design more than it sounds like it would. When the platform is fixed by what has been donated, the engineering effort moves into making the ingest disciplined enough that the platform choice stops mattering.</p>
       </div>
     </article>
@@ -106,29 +120,23 @@
       <div class="case-label">The result</div>
       <div class="case-body">
         <table class="dt">
-          <caption>Consolidation</caption>
+          <caption>VietHope, Jul 2025 to now</caption>
           <thead><tr><th scope="col">Measure</th><th scope="col">Value</th></tr></thead>
           <tbody>
-            <tr><td>Sources aggregated into one CRM</td><td class="v">20+</td></tr>
-            <tr><td>Donor and partner records unified</td><td class="v">5,000+</td></tr>
-            <tr><td>Manual reporting cycle</td><td class="v">Removed</td></tr>
+            <tr><td>Systems consolidated into one source of truth</td><td class="v">10+</td></tr>
+            <tr><td>Records deduplicated and unified</td><td class="v">10,000+</td></tr>
+            <tr><td>Manual reporting removed, per week</td><td class="v">~10 hrs</td></tr>
+            <tr><td>Campaigns with automated data flows</td><td class="v">20+</td></tr>
+            <tr><td>Fundraising program I lead, per year</td><td class="v">$150K+</td></tr>
           </tbody>
         </table>
-        <p style="margin-top:28px">The dashboards are used by <b>executives</b>, <b>program teams</b> and <b>marketing teams</b> — three audiences who previously would each have asked someone to assemble a different spreadsheet.</p>
-      </div>
-    </article>
-
-    <article class="case-block reveal">
-      <div class="case-label">Where it goes next</div>
-      <div class="case-body">
-        <p>Still in progress. The current direction is improving the dashboards and sharpening the business impact behind them, and using the data to support other teams rather than only the fundraising side.</p>
-        <p>The interesting shift is that the work has moved past consolidation. Once there is one source of truth, the question stops being <em>where is the data</em> and starts being <em>what should we do about what it says</em>.</p>
+        <p style="margin-top:28px">Once there is one source of truth, the question stops being <em>where is the data</em> and starts being <em>what should we do about what it says</em>. That is the part of the job I am now responsible for.</p>
       </div>
     </article>
 
     <nav class="pager" style="margin-top:56px" aria-label="Other roles">
-      <a href="../sanofi/"><span class="pg-k">Previous</span><span class="pg-v">Business Data Science &amp; A2R Trainee, Sanofi</span></a>
-      <a class="next" href="../amazing-people/"><span class="pg-k">Next</span><span class="pg-v">Co-Founder, Head of Product &amp; AI, Atlas Go</span></a>
+      <a href="../research/"><span class="pg-k">Previous</span><span class="pg-v">Research Assistant, University of Manitoba</span></a>
+      <a class="next" href="../sanofi/"><span class="pg-k">Next</span><span class="pg-v">Business Data Science &amp; A2R Trainee, Sanofi</span></a>
     </nav>
 
   </div>
@@ -140,7 +148,7 @@
     <div class="reveal">
       <span class="eyebrow">Let us build something</span>
       <h2 style="margin-top:18px">Always up for a good data problem.</h2>
-      <p class="sub">Reach out about 2026 internships in business analysis, insight, or AI product. Or anything that needs cleaner data and a sharper decision at the end of it.</p>
+      <p class="sub">Reach out about new-grad roles in business analysis, insight, or AI product, starting after April 2027. Or anything that needs cleaner data and a sharper decision at the end of it.</p>
       <div class="contact-row">
         <a class="btn btn-solid" href="mailto:felixv.work@outlook.com">felixv.work@outlook.com</a>
         <a class="btn btn-ghost" href="https://www.linkedin.com/in/felixvo7/" target="_blank" rel="noopener">LinkedIn</a>

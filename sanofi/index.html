@@ -3,22 +3,22 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sanofi Aventis — Forecasting a diabetes portfolio · Felix Vo</title>
-<meta name="description" content="Sell out forecasting at 5 to 10% MAPE for a diabetes portfolio that had been running on judgment, and a two day manual reporting build cut to thirty seconds.">
+<title>Sanofi Aventis · Forecasting a diabetes portfolio · Felix Vo</title>
+<meta name="description" content="Sell-in and sell-out forecasting at 0.1% variance to budget for a diabetes portfolio that had been running on judgment, and a two day manual reporting build cut to thirty seconds.">
 <meta name="author" content="Hoang Bao Long (Felix) Vo">
 <meta name="theme-color" content="#0E1F17">
 <link rel="canonical" href="https://felixxvo7.github.io/sanofi/">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://felixxvo7.github.io/sanofi/">
 <meta property="og:site_name" content="Felix Vo">
-<meta property="og:title" content="Sanofi Aventis — Forecasting a diabetes portfolio">
-<meta property="og:description" content="Sell out forecasting at 5 to 10% MAPE for a portfolio running on judgment, and a two day manual reporting build cut to thirty seconds.">
+<meta property="og:title" content="Sanofi Aventis · Forecasting a diabetes portfolio">
+<meta property="og:description" content="Forecasting at 0.1% variance to budget for a portfolio running on judgment, and a two day manual reporting build cut to thirty seconds.">
 <meta property="og:image" content="https://felixxvo7.github.io/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Sanofi Aventis — Forecasting a diabetes portfolio">
-<meta name="twitter:description" content="Sell out forecasting at 5 to 10% MAPE, and a two day manual reporting build cut to thirty seconds.">
+<meta name="twitter:title" content="Sanofi Aventis · Forecasting a diabetes portfolio">
+<meta name="twitter:description" content="Forecasting at 0.1% variance to budget, and a two day manual reporting build cut to thirty seconds.">
 <meta name="twitter:image" content="https://felixxvo7.github.io/og.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2032%2032%27%3E%3Crect%20width%3D%2732%27%20height%3D%2732%27%20rx%3D%276%27%20fill%3D%27%230E1F17%27/%3E%3Ccircle%20cx%3D%2716%27%20cy%3D%2716%27%20r%3D%275%27%20fill%3D%27%23C9A86A%27/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -46,7 +46,7 @@
 <header class="page-head">
   <div class="wrap">
     <a class="backlink" href="../#work"><span class="arr" aria-hidden="true">←</span> All work</a>
-    <span class="ph-when">May 2025 – Oct 2025</span>
+    <span class="ph-when">May 2025 to Oct 2025</span>
     <h1>Forecasting a portfolio that had been running on judgment</h1>
     <div class="ph-org">Sanofi Aventis <span>/ Business Data Science &amp; A2R Trainee</span></div>
     <div class="ph-org" style="margin-top:4px">Southeast Asia and India <span>/ Remote</span></div>
@@ -87,7 +87,9 @@
         <p>Two things, aimed at the two different failures.</p>
         <h3>A sell out forecasting model</h3>
         <p>A combination of <b>statistical time series and ML/DL methods</b>, built as an improvement on work the team had already started rather than a greenfield replacement. That mattered politically as much as technically: it inherited the team's existing assumptions instead of arriving to overturn them.</p>
-        <p>It forecasts <b>monthly and quarterly</b>, broken down <b>by SKU, by channel and by region</b>, which is the grain the downstream teams actually plan at. A single national annual number would have been easier to build and useless to act on.</p>
+        <p>It forecasts <b>sell-in and sell-out</b>, <b>monthly and quarterly</b>, broken down <b>by SKU, by channel and by region</b>, which is the grain the downstream teams actually plan at. A single national annual number would have been easier to build and useless to act on.</p>
+        <p>I reconciled the forecast against the MCO budget, validated it against go-live months, and presented it to the commercial team and the Head of Pharma, benchmarking against competitors to test the assumptions underneath it.</p>
+        <figure class="chart chart-scroll"><!--chart:sn-grain--><svg role="img" aria-labelledby="sn-grain-t" viewBox="0 0 830 250" xmlns="http://www.w3.org/2000/svg"><text x="20" y="22" font-family="'JetBrains Mono', monospace" font-size="11" fill="#7FA88C" text-anchor="start" font-weight="400">FORECAST GRAIN</text><rect x="20" y="38" width="190" height="40" rx="6" fill="#16352A" stroke="#2F5A45"/><text x="34" y="56" font-family="'Instrument Sans', system-ui, sans-serif" font-size="13" fill="#F4EFE3" text-anchor="start" font-weight="400">5 diabetes SKUs</text><text x="34" y="71" font-family="'JetBrains Mono', monospace" font-size="11" fill="#7FA88C" text-anchor="start" font-weight="400">by product</text><path d="M210,58 C265.0,58 265.0,130 320,130" fill="none" stroke="#7FA88C" stroke-width="1"/><circle cx="320" cy="130" r="2.6" fill="#7FA88C"/><rect x="20" y="88" width="190" height="40" rx="6" fill="#16352A" stroke="#2F5A45"/><text x="34" y="106" font-family="'Instrument Sans', system-ui, sans-serif" font-size="13" fill="#F4EFE3" text-anchor="start" font-weight="400">By channel</text><text x="34" y="121" font-family="'JetBrains Mono', monospace" font-size="11" fill="#7FA88C" text-anchor="start" font-weight="400">sell-in and sell-out</text><path d="M210,108 C265.0,108 265.0,130 320,130" fill="none" stroke="#7FA88C" stroke-width="1"/><circle cx="320" cy="130" r="2.6" fill="#7FA88C"/><rect x="20" y="138" width="190" height="40" rx="6" fill="#16352A" stroke="#2F5A45"/><text x="34" y="156" font-family="'Instrument Sans', system-ui, sans-serif" font-size="13" fill="#F4EFE3" text-anchor="start" font-weight="400">By region</text><text x="34" y="171" font-family="'JetBrains Mono', monospace" font-size="11" fill="#7FA88C" text-anchor="start" font-weight="400">SEA and India</text><path d="M210,158 C265.0,158 265.0,130 320,130" fill="none" stroke="#7FA88C" stroke-width="1"/><circle cx="320" cy="130" r="2.6" fill="#7FA88C"/><rect x="20" y="188" width="190" height="40" rx="6" fill="#16352A" stroke="#2F5A45"/><text x="34" y="206" font-family="'Instrument Sans', system-ui, sans-serif" font-size="13" fill="#F4EFE3" text-anchor="start" font-weight="400">Monthly, quarterly</text><text x="34" y="221" font-family="'JetBrains Mono', monospace" font-size="11" fill="#7FA88C" text-anchor="start" font-weight="400">the planning cadence</text><path d="M210,208 C265.0,208 265.0,130 320,130" fill="none" stroke="#7FA88C" stroke-width="1"/><circle cx="320" cy="130" r="2.6" fill="#7FA88C"/><rect x="320" y="88" width="180" height="84" rx="6" fill="#2F5A45" stroke="#C9A86A"/><text x="410" y="120" font-family="'Fraunces', serif" font-size="15" fill="#F4EFE3" text-anchor="middle" font-weight="600">Hybrid model</text><text x="410" y="140" font-family="'JetBrains Mono', monospace" font-size="11" fill="#E8E0CF" text-anchor="middle" font-weight="400">time series + ML/DL</text><text x="410" y="158" font-family="'JetBrains Mono', monospace" font-size="12" fill="#C9A86A" text-anchor="middle" font-weight="400">0.1% vs budget</text><path d="M500,130 C555.0,130 555.0,70 610,70" fill="none" stroke="#C9A86A" stroke-width="1.2"/><circle cx="610" cy="70" r="2.6" fill="#C9A86A"/><rect x="610" y="50" width="200" height="42" rx="6" fill="#16352A" stroke="#2F5A45"/><text x="624" y="69" font-family="'Instrument Sans', system-ui, sans-serif" font-size="13" fill="#F4EFE3" text-anchor="start" font-weight="400">Supply chain</text><text x="624" y="84" font-family="'JetBrains Mono', monospace" font-size="11" fill="#7FA88C" text-anchor="start" font-weight="400">what to import, where</text><path d="M500,130 C555.0,130 555.0,132 610,132" fill="none" stroke="#C9A86A" stroke-width="1.2"/><circle cx="610" cy="132" r="2.6" fill="#C9A86A"/><rect x="610" y="112" width="200" height="42" rx="6" fill="#16352A" stroke="#2F5A45"/><text x="624" y="131" font-family="'Instrument Sans', system-ui, sans-serif" font-size="13" fill="#F4EFE3" text-anchor="start" font-weight="400">Commercial</text><text x="624" y="146" font-family="'JetBrains Mono', monospace" font-size="11" fill="#7FA88C" text-anchor="start" font-weight="400">trend behind marketing spend</text><path d="M500,130 C555.0,130 555.0,194 610,194" fill="none" stroke="#C9A86A" stroke-width="1.2"/><circle cx="610" cy="194" r="2.6" fill="#C9A86A"/><rect x="610" y="174" width="200" height="42" rx="6" fill="#16352A" stroke="#2F5A45"/><text x="624" y="193" font-family="'Instrument Sans', system-ui, sans-serif" font-size="13" fill="#F4EFE3" text-anchor="start" font-weight="400">Finance and MCO</text><text x="624" y="208" font-family="'JetBrains Mono', monospace" font-size="11" fill="#7FA88C" text-anchor="start" font-weight="400">2026 budget and sales plan</text><title id="sn-grain-t">Forecast built by SKU, channel, region and month, feeding supply chain, commercial and finance planning.</title></svg><!--/chart:sn-grain--><figcaption>One model, cut at the grain each team plans at, feeding three different decisions.</figcaption></figure>
         <h3>A reporting pipeline that runs itself</h3>
         <p>Cost allocation, P&amp;L reporting and the SAP pipelines were automated with a <b>Python and VBA hybrid</b>. VBA is not the fashionable half of that sentence, but it is what the finance team already had and already trusted, and it meant the automation landed inside their existing workflow instead of beside it.</p>
       </div>
@@ -96,6 +98,176 @@
     <article class="case-block reveal">
       <div class="case-label">The result</div>
       <div class="case-body">
+        <figure class="chart"><!--chart:sn-speed--><svg role="img" aria-labelledby="sn-speed-t" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 564.706563 146.168781" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ 
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 146.168781 
+L 564.706563 146.168781 
+L 564.706563 0 
+L 0 0 
+L 0 146.168781 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 137.026563 125.568 
+L 561.106562 125.568 
+L 561.106562 3.6 
+L 137.026563 3.6 
+L 137.026563 125.568 
+z
+" style="fill: none"/>
+   </g>
+   <g id="patch_3">
+    <path d="M -92105.160806 9.144 
+L 516.003267 9.144 
+L 516.003267 46.104 
+L -92105.160806 46.104 
+z
+" clip-path="url(#pf08c5b85f5)" style="fill: #2f5a45"/>
+   </g>
+   <g id="patch_4">
+    <path d="M -92105.160806 83.064 
+L 180.993304 83.064 
+L 180.993304 120.024 
+L -92105.160806 120.024 
+z
+" clip-path="url(#pf08c5b85f5)" style="fill: #c9a86a"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 180.993304 125.568 
+L 180.993304 3.6 
+" clip-path="url(#pf08c5b85f5)" style="fill: none; stroke: #27463a; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2">
+      <defs>
+       <path id="m821c39b508" d="M 0 0 
+L 0 3.5 
+" style="stroke: #7fa88c; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m821c39b508" x="180.993304" y="125.568" style="fill: #7fa88c; stroke: #7fa88c; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family:'JetBrains Mono', monospace; text-anchor: middle; fill: #7fa88c" x="180.993304" y="140.165656" transform="rotate(-0 180.993304 140.165656)">30 s</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 372.589933 125.568 
+L 372.589933 3.6 
+" clip-path="url(#pf08c5b85f5)" style="fill: none; stroke: #27463a; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m821c39b508" x="372.589933" y="125.568" style="fill: #7fa88c; stroke: #7fa88c; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family:'JetBrains Mono', monospace; text-anchor: middle; fill: #7fa88c" x="372.589933" y="140.166438" transform="rotate(-0 372.589933 140.166438)">1 hr</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 499.776451 125.568 
+L 499.776451 3.6 
+" clip-path="url(#pf08c5b85f5)" style="fill: none; stroke: #27463a; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m821c39b508" x="499.776451" y="125.568" style="fill: #7fa88c; stroke: #7fa88c; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 10px; font-family:'JetBrains Mono', monospace; text-anchor: middle; fill: #7fa88c" x="499.776451" y="140.166438" transform="rotate(-0 499.776451 140.166438)">1 day</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_7">
+      <defs>
+       <path id="m3ffc43f485" d="M 0 0 
+L -3.5 0 
+" style="stroke: #7fa88c; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m3ffc43f485" x="137.026563" y="27.624" style="fill: #7fa88c; stroke: #7fa88c; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 10px; font-family:'JetBrains Mono', monospace; text-anchor: end; fill: #7fa88c" x="130.026563" y="31.449781" transform="rotate(-0 130.026563 31.449781)">Manual Excel build</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m3ffc43f485" x="137.026563" y="101.544" style="fill: #7fa88c; stroke: #7fa88c; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 10px; font-family:'JetBrains Mono', monospace; text-anchor: end; fill: #7fa88c" x="130.026563" y="105.369781" transform="rotate(-0 130.026563 105.369781)">Python + VBA pipeline</text>
+     </g>
+    </g>
+   </g>
+   <g id="LineCollection_1">
+    <path d="M 499.776451 27.624 
+L 527.516376 27.624 
+" clip-path="url(#pf08c5b85f5)" style="fill: none; stroke: #7fa88c"/>
+    <path d="M 180.993304 101.544 
+L 180.993304 101.544 
+" clip-path="url(#pf08c5b85f5)" style="fill: none; stroke: #7fa88c"/>
+   </g>
+   <g id="line2d_9">
+    <defs>
+     <path id="m2262a49f97" d="M 0 4 
+L 0 -4 
+" style="stroke: #7fa88c"/>
+    </defs>
+    <g clip-path="url(#pf08c5b85f5)">
+     <use xlink:href="#m2262a49f97" x="499.776451" y="27.624" style="fill: #1f77b4; stroke: #7fa88c"/>
+     <use xlink:href="#m2262a49f97" x="180.993304" y="101.544" style="fill: #1f77b4; stroke: #7fa88c"/>
+    </g>
+   </g>
+   <g id="line2d_10">
+    <g clip-path="url(#pf08c5b85f5)">
+     <use xlink:href="#m2262a49f97" x="527.516376" y="27.624" style="fill: #1f77b4; stroke: #7fa88c"/>
+     <use xlink:href="#m2262a49f97" x="180.993304" y="101.544" style="fill: #1f77b4; stroke: #7fa88c"/>
+    </g>
+   </g>
+   <g id="patch_5">
+    <path d="M 137.026563 125.568 
+L 137.026563 3.6 
+" style="fill: none; stroke: #27463a; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 137.026563 125.568 
+L 561.106562 125.568 
+" style="fill: none; stroke: #27463a; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 11px; font-family:'JetBrains Mono', monospace; text-anchor: end; fill: #0e1f17" x="488.263342" y="30.481852" transform="rotate(-0 488.263342 30.481852)">1 to 2 days</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 11px; font-family:'JetBrains Mono', monospace; text-anchor: start; fill: #c9a86a" x="194.459008" y="104.401852" transform="rotate(-0 194.459008 104.401852)">30 seconds</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pf08c5b85f5">
+   <rect x="137.026563" y="3.6" width="424.08" height="121.968"/>
+  </clipPath>
+ </defs>
+<title id="sn-speed-t">Reporting build time cut from 1 to 2 days to 30 seconds, log scale.</title></svg>
+<!--/chart:sn-speed--><figcaption>Reporting build time, log scale. Same output, roughly three thousand times faster.</figcaption></figure>
         <div class="ba">
           <div class="ba-cell">
             <div class="ba-k">Before</div>
@@ -110,11 +282,11 @@
           </div>
         </div>
         <table class="dt" style="margin-top:32px">
-          <caption>Forecast accuracy, 5 diabetes SKUs</caption>
+          <caption>Forecast and finance, diabetes line</caption>
           <thead><tr><th scope="col">Measure</th><th scope="col">Value</th></tr></thead>
           <tbody>
-            <tr><td>Forecast error, MAPE</td><td class="v">5–10%</td></tr>
-            <tr><td>Variance to budget</td><td class="v">0.1%</td></tr>
+                        <tr><td>Forecast variance to budget</td><td class="v">0.1%</td></tr>
+            <tr><td>Planning cycle supported</td><td class="v">2026 sales plan</td></tr>
             <tr><td>Legal entities consolidated in Power BI</td><td class="v">6+</td></tr>
           </tbody>
         </table>
@@ -134,15 +306,15 @@
       <div class="case-label">Hardest part</div>
       <div class="case-body">
         <p>Not the modelling. The hardest part was <b>understanding what the insight actually was, and then explaining and interpreting the trend</b> to people who would act on it.</p>
-        <p>A model that produces 5 to 10% MAPE and cannot be explained to a commercial lead is not finished. Most of the difficulty in this role sat in that last translation step, between a number being correct and a number being usable by someone who has to commit budget against it.</p>
+        <p>A model that lands within 0.1% of budget and cannot be explained to a commercial lead is not finished. Most of the difficulty in this role sat in that last translation step, between a number being correct and a number being usable by someone who has to commit budget against it.</p>
       </div>
     </article>
 
-    <p class="case-label" style="color:var(--sage);margin-top:44px;font-size:11.5px;letter-spacing:.1em">Note — market names, volumes and trend directions are withheld. Figures shown are accuracy and process metrics only.</p>
+    <p class="case-label" style="color:var(--sage);margin-top:44px;font-size:11.5px;letter-spacing:.1em">Note: market names, volumes and trend directions are withheld. Figures shown are accuracy and process metrics only.</p>
 
     <nav class="pager" style="margin-top:56px" aria-label="Other roles">
-      <a href="../research/"><span class="pg-k">Previous</span><span class="pg-v">Research Assistant, University of Manitoba</span></a>
-      <a class="next" href="../viethope/"><span class="pg-k">Next</span><span class="pg-v">Data Analytics Engineer, VietHope</span></a>
+      <a href="../viethope/"><span class="pg-k">Previous</span><span class="pg-v">Data Systems and Analytics Manager, VietHope</span></a>
+      <a class="next" href="../amazing-people/"><span class="pg-k">Next</span><span class="pg-v">Co-Founder, Head of Product &amp; AI, Atlas Go</span></a>
     </nav>
 
   </div>
@@ -154,7 +326,7 @@
     <div class="reveal">
       <span class="eyebrow">Let us build something</span>
       <h2 style="margin-top:18px">Always up for a good data problem.</h2>
-      <p class="sub">Reach out about 2026 internships in business analysis, insight, or AI product. Or anything that needs cleaner data and a sharper decision at the end of it.</p>
+      <p class="sub">Reach out about new-grad roles in business analysis, insight, or AI product, starting after April 2027. Or anything that needs cleaner data and a sharper decision at the end of it.</p>
       <div class="contact-row">
         <a class="btn btn-solid" href="mailto:felixv.work@outlook.com">felixv.work@outlook.com</a>
         <a class="btn btn-ghost" href="https://www.linkedin.com/in/felixvo7/" target="_blank" rel="noopener">LinkedIn</a>

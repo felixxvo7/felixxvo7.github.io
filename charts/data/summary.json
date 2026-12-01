@@ -1,0 +1,33 @@
+{
+  "draws": 1000,
+  "seed": 20261014,
+  "minutes": 0.7,
+  "national_cum_share_2021_03_28_q5_q50_q95": [
+    0.222,
+    0.8293,
+    0.9275
+  ],
+  "draws_without_floor_violation": 0.22,
+  "serology_targets_inside_90": 15,
+  "spring_decline_on_and_qc_share": 0.669,
+  "r0_q5_q50_q95_all": [
+    2.7,
+    3.97,
+    5.77
+  ],
+  "r0_q5_q50_q95_spring_decline": [
+    2.62,
+    3.68,
+    5.19
+  ],
+  "imports_q5_q50_q95": [
+    26.0,
+    2015.0,
+    104623.0
+  ],
+  "national_peak_row_q5_q50_q95": [
+    7.0,
+    40.0,
+    57.049999999999955
+  ]
+}
